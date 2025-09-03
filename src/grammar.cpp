@@ -19,13 +19,13 @@ namespace sdptransform
 						// push:
 						"",
 						// reg:
-						std::regex("^(\\d*)$"),
+						std::regex("^ptime:(\\d+(?:$|\\.\\d+))"),
 						// names:
 						{ },
 						// types:
-						{ 'd' },
+						{ 'f' },
 						// format:
-						"%d"
+						"%s"
 					}
 				}
 			},
